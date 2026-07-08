@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#2874f0"/>
+  <!-- Shopping bag -->
+  <path d="M20 24 L22 16 Q22 12 26 12 L38 12 Q42 12 42 16 L44 24"
+        fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="17" y="24" width="30" height="24" rx="3" fill="#ffffff"/>
+  <rect x="17" y="24" width="30" height="7" rx="3" fill="#f5c518"/>
+  <text x="32" y="44" font-family="Arial, sans-serif" font-size="15" font-weight="700"
+        fill="#2874f0" text-anchor="middle">S</text>
+</svg>

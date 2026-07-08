@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+<link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+<link rel="manifest" href="site.webmanifest">
+<title>Register — ShopKart</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="navbar-mount"></div>
+
+<div class="auth-page">
+  <div class="auth-card">
+    <div class="auth-header">
+      <h1>Create Account</h1>
+      <p>Join ShopKart for exclusive deals and offers</p>
+    </div>
+    <div class="auth-body">
+      <form id="registerForm">
+        <div class="form-group">
+          <label class="form-label">Full Name</label>
+          <input type="text" class="form-input" id="regName" required placeholder="John Doe">
+        </div>
+        <div class="form-group mt-16">
+          <label class="form-label">Email Address</label>
+          <input type="email" class="form-input" id="regEmail" required placeholder="you@example.com">
+        </div>
+        <div class="form-group mt-16">
+          <label class="form-label">Phone Number</label>
+          <input type="tel" class="form-input" id="regPhone" placeholder="9876543210">
+        </div>
+        <div class="form-group mt-16">
+          <label class="form-label">Password</label>
+          <input type="password" class="form-input" id="regPassword" required placeholder="Create a strong password">
+          <div class="password-strength" id="strengthBar"></div>
+          <span id="strengthLabel" style="font-size:12px;color:var(--text-secondary)"></span>
+        </div>
+        <button type="submit" class="auth-btn" id="registerBtn">Create Account</button>
+      </form>
+      <div class="auth-switch">
+        Already have an account? <a href="login.html">Login</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="footer-mount"></div>
+
+<script src="js/api.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

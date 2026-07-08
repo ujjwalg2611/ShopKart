@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+<link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+<link rel="manifest" href="site.webmanifest">
+<title>My Wishlist — ShopKart</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="navbar-mount"></div>
+
+<div class="section" style="margin:16px;border-radius:8px">
+  <div class="section-header">
+    <div class="section-title">My <span>Wishlist</span></div>
+  </div>
+  <div class="product-grid" id="wishlistPageGrid" style="padding:16px 0">
+    <div class="loading-overlay"><div class="spinner"></div></div>
+  </div>
+</div>
+
+<div id="footer-mount"></div>
+
+<script src="js/api.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/product-card.js"></script>
+<script>
+async function loadWishlistPage() {
+  const grid = document.getElementById('wishlistPageGrid');
+  if (!store.isLoggedIn()) {
+    grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1"><div class="empty-icon">🔒</div><h2>Please login to view your wishlist</h2><a href="login.html" class="empty-cta">Login</a></div>`;
+    return;
+  }
+  try {
+    const data = await api.get('/wishlist');
+    store.wishlist = data.wishlist.map(p => p._id);
+    if (data.wishlist.length === 0) {
+      grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1"><div class="empty-icon">♡</div><h2>Your wishlist is empty</h2><p>Save items you love for later</p><a href="index.html" class="empty-cta">Explore Products</a></div>`;
+      return;
+    }
+    renderProductCards(grid, data.wishlist);
+  } catch (err) {
+    grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1"><h2>Error loading wishlist</h2><p>${escapeHtml(err.message)}</p></div>`;
+  }
+}
+document.addEventListener('DOMContentLoaded', loadWishlistPage);
+</script>
+</body>
+</html>

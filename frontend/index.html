@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+<link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+<link rel="manifest" href="site.webmanifest">
+<title>ShopKart — Online Shopping for Electronics, Fashion, Home & More</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="navbar-mount"></div>
+
+<!-- Hero Carousel -->
+<div class="carousel-wrapper">
+  <div class="carousel-track" id="carouselTrack">
+    <div class="carousel-slide">
+      <div class="carousel-content">
+        <div class="carousel-label">Big Billion Sale</div>
+        <div class="carousel-title">Up to 80% Off<br>Electronics</div>
+        <div class="carousel-subtitle">Top brands, unbeatable prices</div>
+        <a href="listing.html?category=Electronics" class="carousel-cta">Shop Now</a>
+      </div>
+      <img class="carousel-img" src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=500" alt="Electronics sale">
+    </div>
+    <div class="carousel-slide">
+      <div class="carousel-content">
+        <div class="carousel-label">New Arrivals</div>
+        <div class="carousel-title">Fashion Fiesta<br>Starting ₹299</div>
+        <div class="carousel-subtitle">Trending styles for everyone</div>
+        <a href="listing.html?category=Fashion" class="carousel-cta">Explore</a>
+      </div>
+      <img class="carousel-img" src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=500" alt="Fashion sale">
+    </div>
+    <div class="carousel-slide">
+      <div class="carousel-content">
+        <div class="carousel-label">Home Essentials</div>
+        <div class="carousel-title">Transform Your<br>Living Space</div>
+        <div class="carousel-subtitle">Up to 60% off kitchen & home</div>
+        <a href="listing.html?category=Home%20%26%20Kitchen" class="carousel-cta">Discover</a>
+      </div>
+      <img class="carousel-img" src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=500" alt="Home sale">
+    </div>
+    <div class="carousel-slide">
+      <div class="carousel-content">
+        <div class="carousel-label">Beauty Bonanza</div>
+        <div class="carousel-title">Glow Up<br>This Season</div>
+        <div class="carousel-subtitle">Premium skincare & makeup</div>
+        <a href="listing.html?category=Beauty" class="carousel-cta">Shop Beauty</a>
+      </div>
+      <img class="carousel-img" src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=500" alt="Beauty sale">
+    </div>
+    <div class="carousel-slide">
+      <div class="carousel-content">
+        <div class="carousel-label">Sports & Fitness</div>
+        <div class="carousel-title">Gear Up for<br>Your Goals</div>
+        <div class="carousel-subtitle">Quality sportswear & equipment</div>
+        <a href="listing.html?category=Sports" class="carousel-cta">Shop Sports</a>
+      </div>
+      <img class="carousel-img" src="https://images.unsplash.com/photo-1517649763962-0c623066013b?w=500" alt="Sports sale">
+    </div>
+  </div>
+  <button class="carousel-arrow prev" id="carouselPrev">‹</button>
+  <button class="carousel-arrow next" id="carouselNext">›</button>
+  <div class="carousel-controls" id="carouselDots"></div>
+</div>
+
+<!-- Category Grid -->
+<div class="section">
+  <div class="cat-grid" id="categoryGrid"></div>
+</div>
+
+<!-- Deals of the Day -->
+<div class="section">
+  <div class="deals-header">
+    <div class="deals-title">Deals of the <span>Day</span></div>
+    <div class="countdown">
+      <span class="countdown-label">Ends in</span>
+      <span class="countdown-block" id="cdHours">00</span>
+      <span class="countdown-sep">:</span>
+      <span class="countdown-block" id="cdMins">00</span>
+      <span class="countdown-sep">:</span>
+      <span class="countdown-block" id="cdSecs">00</span>
+    </div>
+  </div>
+  <div class="products-scroll" id="dealsScroll">
+    <div class="skeleton skeleton-card"><div class="skeleton skeleton-img"></div><div class="skeleton skeleton-line"></div><div class="skeleton skeleton-line short"></div></div>
+    <div class="skeleton skeleton-card"><div class="skeleton skeleton-img"></div><div class="skeleton skeleton-line"></div><div class="skeleton skeleton-line short"></div></div>
+    <div class="skeleton skeleton-card"><div class="skeleton skeleton-img"></div><div class="skeleton skeleton-line"></div><div class="skeleton skeleton-line short"></div></div>
+  </div>
+</div>
+
+<!-- Featured Products -->
+<div class="section">
+  <div class="section-header">
+    <div class="section-title">Trending <span>Products</span></div>
+    <a href="listing.html" class="view-all">View All</a>
+  </div>
+  <div class="products-scroll" id="featuredScroll">
+    <div class="skeleton skeleton-card"><div class="skeleton skeleton-img"></div><div class="skeleton skeleton-line"></div><div class="skeleton skeleton-line short"></div></div>
+    <div class="skeleton skeleton-card"><div class="skeleton skeleton-img"></div><div class="skeleton skeleton-line"></div><div class="skeleton skeleton-line short"></div></div>
+    <div class="skeleton skeleton-card"><div class="skeleton skeleton-img"></div><div class="skeleton skeleton-line"></div><div class="skeleton skeleton-line short"></div></div>
+  </div>
+</div>
+
+<!-- Mini Banners -->
+<div class="banner-section">
+  <div class="mini-banner" onclick="navigateTo('listing.html?category=Electronics')">
+    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=400" alt="Laptops">
+  </div>
+  <div class="mini-banner" onclick="navigateTo('listing.html?category=Fashion')">
+    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=400" alt="Fashion">
+  </div>
+  <div class="mini-banner" onclick="navigateTo('listing.html?category=Beauty')">
+    <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=400" alt="Beauty">
+  </div>
+</div>
+
+<!-- All Products -->
+<div class="section">
+  <div class="section-header">
+    <div class="section-title">Just For <span>You</span></div>
+    <a href="listing.html" class="view-all">View All</a>
+  </div>
+  <div class="product-grid" id="allProductsGrid" style="padding:16px 0;">
+    <div class="skeleton skeleton-card"><div class="skeleton skeleton-img"></div><div class="skeleton skeleton-line"></div><div class="skeleton skeleton-line short"></div></div>
+    <div class="skeleton skeleton-card"><div class="skeleton skeleton-img"></div><div class="skeleton skeleton-line"></div><div class="skeleton skeleton-line short"></div></div>
+    <div class="skeleton skeleton-card"><div class="skeleton skeleton-img"></div><div class="skeleton skeleton-line"></div><div class="skeleton skeleton-line short"></div></div>
+    <div class="skeleton skeleton-card"><div class="skeleton skeleton-img"></div><div class="skeleton skeleton-line"></div><div class="skeleton skeleton-line short"></div></div>
+  </div>
+</div>
+
+<!-- Recently Viewed -->
+<div class="section hidden" id="recentlyViewedSection">
+  <div class="section-header">
+    <div class="section-title">Recently <span>Viewed</span></div>
+  </div>
+  <div class="products-scroll" id="recentlyViewedScroll"></div>
+</div>
+
+<div id="footer-mount"></div>
+
+<script src="https://cdn.socket.io/4.6.1/socket.io.min.js"></script>
+<script src="js/api.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/product-card.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
