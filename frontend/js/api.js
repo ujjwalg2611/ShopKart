@@ -12,7 +12,7 @@ const devHost = window.location.hostname || 'localhost';
 const devProtocol = window.location.protocol === 'file:' ? 'http:' : window.location.protocol;
 
 // ADD THIS — your live Render backend URL, filled in after Step 5
-const PROD_BACKEND_URL = 'https://your-app-name.onrender.com';
+const PROD_BACKEND_URL = 'https://shopkart-otln.onrender.com';
 
 const API_BASE = isDevFrontend ? `${devProtocol}//${devHost}:${BACKEND_PORT}/api` : `${PROD_BACKEND_URL}/api`;
 const SOCKET_URL = isDevFrontend ? `${devProtocol}//${devHost}:${BACKEND_PORT}` : PROD_BACKEND_URL;
